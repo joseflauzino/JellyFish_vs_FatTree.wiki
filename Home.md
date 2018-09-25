@@ -7,20 +7,23 @@ No momento da publicação desse artigo (em 2012), já haviam diversas pesquisas
 
 A solução proposta pelos autores, denominada Jellyfish, é um novo método de interconexão de rede que adota uma topologia de grafo aleatório e possibilita naturalmente a expanssão incremental. 
 
-Ok - Que problema a Jellyfish estava tentando resolver?
+Ok (tentar melhorar) - Que problema a Jellyfish estava tentando resolver?
 Ok (tentar melhorar) - Qual era o estado da arte no momento em que o artigo foi publicado?
 
-Um breve resumo dos métodos e resultados do artigo original (com foco especial na Figura 9 e na Tabela 1)
+## Experimentos do artigo
 
-Detalhe sobre sua abordagem para reproduzir a figura.
+- Um breve resumo dos métodos e resultados do artigo original (com foco especial na Figura 9 e na Tabela 1)
 
-Destaque as vantagens da sua abordagem
+# Reproduzindo experimentos
+## Figura 9
+- Detalhe sobre sua abordagem para reproduzir a figura.
+- Destaque as vantagens da sua abordagem
+- Qual o resultado que você conseguiu? Correspondeu ao papel original?
+- Você estendeu o experimento de alguma forma?
 
-Qual o resultado que você conseguiu? Correspondeu ao papel original?
+## Tabela 1
 
-Você estendeu o experimento de alguma forma?
-
-# Desafios encontrados
+## Desafios encontrados
 
 # Referências
 [1] Ankit Singla, Chi-Yao Hong, Lucian Popa, and P. Brighten Godfrey. 2011. Jellyfish: networking data centers, randomly. In Proceedings of the 3rd USENIX conference on Hot topics in cloud computing (HotCloud'11). USENIX Association, Berkeley, CA, USA, 12-12.
