@@ -7,7 +7,7 @@ Embora a topologia Fat-Tree permita um certo nível de expanssão, para adiciona
 
 A solução proposta pelos autores, denominada Jellyfish, é um novo método de interconexão de rede que adota uma topologia de grafo aleatório e possibilita naturalmente a expanssão incremental. No caso mais básico apresentado no trabalho, a rede possui switches com a mesma quantidade de portas e servidores, se tornando assim um grafo regular aleatório.
 
-Todavia, ao empregar uma nova topologia, novos desafios podem surgir e um deles está relacionado ao roteamento. Isso porque, parte da proposta é que a topologia ofereça uma grande diversidade de caminhos para os nós se conectarem. Essa característica torna a Jellyfish uma rede de alta capacidade, pois o objetivo é que os dados fluam por diferentes caminhos de forma simultânea, utilizando assim a capacidade total da rede (evitando o desperdício de recurso). Sendo assim, é preciso que o protocolo de roteamento seja capaz de identificar a maior quantidade possível de caminhos (usando o maior número de links) para encaminhar o tráfego através desses caminhos. 
+Todavia, ao empregar uma nova topologia, novos desafios podem surgir como o roteamento e o controle de congestionamento. Isso porque, parte da proposta é que a topologia ofereça uma grande diversidade de caminhos para os nós se conectarem. Essa característica torna a Jellyfish uma rede de alta capacidade, pois o objetivo é que os dados fluam de forma balanceada por diferentes caminhos, utilizando a capacidade total da rede (evitando o desperdício de recurso). Sendo assim, é preciso que o protocolo de roteamento seja capaz de identificar a maior quantidade possível de caminhos (usando o maior número de links, sem deixar links inutilizáveis) para que o protocolo de controle de congestinamento tenha uma variedade de caminhos disponíveis para encaminhar o tráfego de forma balanceada. 
 
 Ok (tentar melhorar) - Que problema a Jellyfish estava tentando resolver?
 Ok (tentar melhorar) - Qual era o estado da arte no momento em que o artigo foi publicado?
@@ -18,8 +18,10 @@ No intuito de apresentar algumas propriedades da Jellyfish, bem como comprovar a
 (falar mais sobre os experimentos)
 
 Dois experimentos foram reproduzidos neste repositório, sendo eles a Figura 9 e a Tabela 1. Ambos estão relacionados à capacidade da topologia.
-A Figura 9  apresenta o comportamento de alguns protocolos rodando em uma topologia Jellyfish. Os protocolos utilizados são o k-shortest-path com k=8 e o ECMP de 8 vias e até mesmo de 64.
-Com os resultados apresentados por essaz figura é possível observar que o ECMP (com 8 ou 64 vias) não fornece uma quantidade interessante de caminhos em uma Jellyfish para que a maior capacidade possível da rede seja utilizada. Isso porque 
+
+A Figura 9  apresenta o comportamento de alguns protocolos de roteamento rodando em uma topologia Jellyfish. Os protocolos utilizados são o k-shortest-path com k=8 e o ECMP de 8 vias e até mesmo de 64. Com os resultados apresentados por essa figura é possível observar que o ECMP (com 8 ou 64 vias) não fornece uma diversidade interessante de caminhos em uma Jellyfish para que a maior capacidade possível da rede seja utilizada. De forma oposta, o k-shortest-path se mostrou ideal para a Jellyfish, já que aproveita melhor os links disponíveis. 
+
+Já a Tabela 1 faz um comparativo do funcionamento de protocolos de controle de congestionamento sendo implementados tanto em uma topologia Jellyfish quanto em uma Fat-Tree. Os protocolos comparados foram o TCP com 1 e 8 fluxos e o MPTCP com 8 subfluxos.
 - Um breve resumo dos métodos e resultados do artigo original (com foco especial na Figura 9 e na Tabela 1)
 
 # Reproduzindo experimentos
