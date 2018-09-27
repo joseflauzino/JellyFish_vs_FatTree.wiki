@@ -28,17 +28,19 @@ Ok (tentar melhorar) - Qual era o estado da arte no momento em que o artigo foi 
 ## Figura 9
 
 ### Detalhes da implementação
-<p align="justify">Por motivos de simplicidade e compatibilidade com o Mininet, python foi a linguagem escolhida para implementação.</p>
+<p align="justify">Por motivos de simplicidade e compatibilidade com o Mininet, python foi a linguagem de programação escolhida para implementação.</p>
 
-<p align="justify">Como a Jellyfish pode ser representada como um grafo regular aleatório, foi usada uma biblioteca python denominada networkx, pois a mesma possibilita elaborar uma diversidade de grafos de forma trivial, além de prover muitas funções, como por exemplo, busca de menor caminho.</p>
+<p align="justify">Já que a Jellyfish pode ser representada como um grafo regular aleatório, foi usada uma biblioteca python denominada networkx, pois a mesma possibilita elaborar uma diversidade de grafos de forma trivial, além de prover muitas funções, como por exemplo, busca de menor caminho.</p>
 
-<p align="justify">A abordagem para executar o experimento foi construir a Jellyfish como um grafo regular aleatório a partir de parâmetros passado por linha de comando a respeito das características da rede, como número de switches, conexões entre os switches e de quantidade de hosts.</p>
+<p align="justify">A abordagem para executar o experimento foi construir a Jellyfish como um grafo regular aleatório a partir de parâmetros passados por linha de comando a respeito das características da rede, como número de switches, conexões entre os switches e de quantidade de hosts.</p>
 
-<p align="justify">Já com o grafo gerado, foi obtido uma lista de adjacência dos nós e em seguida feito a contagem de caminhos com um algoritmo do ECMP e com k-shortest-path.</p>
+<p align="justify">Com o grafo gerado, foi obtido uma lista de adjacência dos nós e em seguida feito a contagem de caminhos com um algoritmo do ECMP e com k-shortest-path.</p>
 
 <p align="justify">Finalmente, a Figura 9 foi gerada usando outra biblioteca python chamada matplotlib.</p>
 
 <p align="justify">Um último passo foi criar as tabelas de roteamento tanto do ECMP quanto do k-shortest-path. Essas tabelas seram utilizadas no próximo experimento.</p>
+
+> Veja no <a href="https://github.com/joseflauzino/JellyFish_vs_FatTree">README</a> como executar o experimento.
 
 
 ### Resultados obtidos
