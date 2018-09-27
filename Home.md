@@ -26,6 +26,21 @@ Já a Tabela 1 faz um comparativo do funcionamento de protocolos de controle de 
 
 # Reproduzindo experimentos
 ## Figura 9
+
+### Detalhes da implementação
+Por motivos de simplicidade e compatibilidade com o Mininet, python foi a linguagem escolhida para implementação.
+Como a Jellyfish pode ser representada como um grafo aleatório regular, foi usada uma biblioteca python denominada networkx, pois a mesma possibilita elaborar uma diversidade de grafos de forma trivial, além de prover muitas funções, como por exemplo, busca de menor caminho.
+
+
+
+### Resultados obtidos
+
+Alimentos | Preço
+--------- | ------
+Arroz     | R$ 10
+Feijão    | R$ 8
+Batata    | R$ 7
+
 - Detalhe sobre sua abordagem para reproduzir a figura.
 - Destaque as vantagens da sua abordagem
 - Qual o resultado que você conseguiu? Correspondeu ao papel original?
