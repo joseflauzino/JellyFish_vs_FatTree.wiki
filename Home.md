@@ -22,11 +22,9 @@ Ok (tentar melhorar) - Qual era o estado da arte no momento em que o artigo foi 
 <p align="justify">A Figura 9  apresenta o comportamento de alguns protocolos de roteamento rodando em uma topologia Jellyfish. Os protocolos utilizados são o k-shortest-path com k=8 e o ECMP de 8 vias e até mesmo de 64. Com os resultados apresentados por essa figura é possível observar que o ECMP (com 8 ou 64 vias) não fornece uma diversidade interessante de caminhos em uma Jellyfish para que a maior capacidade possível da rede seja utilizada. De forma oposta, o k-shortest-path se mostrou ideal para a Jellyfish, já que aproveita melhor os links disponíveis.</p>
 
 <p align="justify">Já a Tabela 1 faz um comparativo do funcionamento de protocolos de controle de congestionamento sendo implementados tanto em uma topologia Jellyfish quanto em uma Fat-Tree. Os protocolos comparados foram o TCP com 1 e 8 fluxos e o MPTCP com 8 subfluxos.</p>
-- Um breve resumo dos métodos e resultados do artigo original (com foco especial na Figura 9 e na Tabela 1)
 
 # Reproduzindo experimentos
 ## Figura 9
-
 ### Detalhes da implementação
 <p align="justify">Por motivos de simplicidade e compatibilidade com o Mininet, python foi a linguagem de programação escolhida para implementação.</p>
 
@@ -42,12 +40,8 @@ Ok (tentar melhorar) - Qual era o estado da arte no momento em que o artigo foi 
 
 > Veja no <a href="https://github.com/joseflauzino/JellyFish_vs_FatTree">README</a> como executar o experimento.
 
-
 ### Resultados obtidos
 
-
-
-- Detalhe sobre sua abordagem para reproduzir a figura.
 - Destaque as vantagens da sua abordagem
 - Qual o resultado que você conseguiu? Correspondeu ao papel original?
 - Você estendeu o experimento de alguma forma?
