@@ -48,7 +48,7 @@ Ok (tentar melhorar) - Qual era o estado da arte no momento em que o artigo foi 
 
 ## Tabela 1
 Congestion Control | Fat-Tree ECMP | Jellyfish ECMP | Jellyfish 8-shortest paths |
------------------- | ------------- | -------------- | -------------------------- |
+------------------ | :-----------: | :------------: | :------------------------: |
 TCP 1 flow         | 48.0%         | 57.9%          | 48.3%                      |
 TCP 8 flows        | 92.2%         | 73.9%          | 92.3%                      |
 MPTCP 8 subflows   | 93.6%         | 76.4%          | 95.1%                      |
