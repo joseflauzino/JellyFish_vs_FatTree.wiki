@@ -36,7 +36,7 @@ Ok (tentar melhorar) - Qual era o estado da arte no momento em que o artigo foi 
 
 <p align="justify">Finalmente, a Figura 9 foi gerada usando outra biblioteca python chamada matplotlib.</p>
 
-<p align="justify">Um último passo foi criar as tabelas de roteamento tanto do ECMP quanto do k-shortest-path. Essas tabelas seram utilizadas no próximo experimento.</p>
+<p align="justify">Um último, que pode ser considerado adicional (já que não faz parte do experimento da Figura 9) passo foi criar as tabelas de roteamento tanto do ECMP quanto do k-shortest-path. Essas tabelas seram utilizadas no próximo experimento.</p>
 
 > Veja no <a href="https://github.com/joseflauzino/JellyFish_vs_FatTree">README</a> como executar o experimento.
 
@@ -52,6 +52,7 @@ Congestion Control | Fat-Tree ECMP | Jellyfish ECMP | Jellyfish 8-shortest paths
 TCP 1 flow         | 48.0%         | 57.9%          | 48.3%                      |
 TCP 8 flows        | 92.2%         | 73.9%          | 92.3%                      |
 MPTCP 8 subflows   | 93.6%         | 76.4%          | 95.1%                      |
+Reprodução da Tabela 1
 
 ## Desafios encontrados
 
