@@ -48,8 +48,10 @@ Os resultados apresentados na Figura 9  dependem de três fatores:
 	- Número de conexões entre switches
 	- Quantidade de hosts
 <p align="justify">Como os autores não mencionam exatamente os valores utilizados, uma bateria de testes foi realizada em busca de um resultado mais próximo possível do original, com o objetivo de tentar comprovar (ao menos visualmente) o comportamento da Jellyfish apresentado no artigo.</p>
+
 <p align="justify">A figura a seguir apresenta o resultado mais aproximado obtido, usando 231 swicthes, com 12 interconexões cada, e 686 hosts.</p>
-<img src="https://github.com/joseflauzino/JellyFish_vs_FatTree/tree/master/figures/figure9_reproduction.png" width="500" ></img>
+
+<img src="https://github.com/joseflauzino/JellyFish_vs_FatTree/tree/master/figures/figure9_reproduction.png"></img>
 
 Reprodução da Figura 9
 
