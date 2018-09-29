@@ -38,12 +38,24 @@ Ok (tentar melhorar) - Qual era o estado da arte no momento em que o artigo foi 
 
 <p align="justify">Um último, que pode ser considerado adicional (já que não faz parte do experimento da Figura 9) passo foi criar as tabelas de roteamento tanto do ECMP quanto do k-shortest-path. Essas tabelas seram utilizadas no próximo experimento.</p>
 
+- Destaque as vantagens da sua abordagem
+
 > Veja no <a href="https://github.com/joseflauzino/JellyFish_vs_FatTree">README</a> como executar o experimento.
 
 ### Resultados obtidos
+Os resultados apresentados na Figura 9  dependem de três fatores:
+	- Número de switches
+	- Número de conexões entre switches
+	- Quantidade de hosts
+Como os autores não mencionam exatamente os valores utilizados, uma bateria de testes foi realizada em busca de um resultado mais próximo possível do original, com o objetivo de tentar comprovar (ao menos visualmente) o comportamento da Jellyfish apresentado no artigo.
+A figura a seguir apresenta o resultado mais aproximado obtido, usando 231 swicthes, com 12 interconexões cada, e 686 hosts.
+<img src="figures/figure9_reproduction.png" width="500" ></img>
+Reprodução da Figura 9
 
-- Destaque as vantagens da sua abordagem
-- Qual o resultado que você conseguiu? Correspondeu ao papel original?
+Essa reprodução reafirma que o ECMP não gera uma diversidade suficiente para a Jellyfish, sendo uma melhor opção o k-shortest-path.
+Foi observado que variando esses fatores as linhas gráfico se altera, porém o comportamento se mantém similar.
+
+OK (tentar melhorar)- Qual o resultado que você conseguiu? Correspondeu ao papel original?
 - Você estendeu o experimento de alguma forma?
 
 ## Tabela 1
@@ -54,6 +66,8 @@ TCP 8 flows        | 92.2%         | 73.9%          | 92.3%                     
 MPTCP 8 subflows   | 93.6%         | 76.4%          | 95.1%                      |
 
 Reprodução da Tabela 1
+
+> Veja no <a href="https://github.com/joseflauzino/JellyFish_vs_FatTree">README</a> como executar o experimento.
 
 ## Desafios encontrados
 
