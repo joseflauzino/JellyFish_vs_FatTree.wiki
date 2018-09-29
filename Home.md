@@ -50,8 +50,7 @@ Os resultados apresentados na Figura 9  dependem de três fatores:
 
 <p align="justify">Essa figura apenas representa em um formato de mais simples visualização os dados obtidos através da contagem feita pelos protocolos. Veja abaixo um pequeno trecho dos dados gerados.</p>
 
-	{('0', '2'): [['0', u'1', u'3', '2'], ['0', u'8', u'9', '2']], ... '9']], ('0', '6'): [['0', '6']], ('1', '8'): [['1', u'0', '8']], ('2', '6'): [['2', u'3', u'1', '6'], ['2', u'4', u'5', '6']], ('6', '8'): [['6', u'0', '8']], ('1', '3'): [['1', '3']], ('4', '9'): [['4', '9']]}
-
+	('0', '2'): [['0', u'1', u'3', '2'], ['0', u'8', u'9', '2']], ('5', '8'): [['5', u'7', '8']]...
 
 <p align="justify">Analisando em detalhe esses dados foi possível observar que 1.525 links são utilizados por no máximo dois caminhos distintos com o ECMP de 8 vias. Isso significa que mais da metade dos links existentes estão sendo utilizados por apenas dois caminhos, ou seja, há um grande desperdício da capacidade da rede.</p>
 
