@@ -47,13 +47,14 @@ Os resultados apresentados na Figura 9  dependem de três fatores:
 	- Número de switches
 	- Número de conexões entre switches
 	- Quantidade de hosts
-Como os autores não mencionam exatamente os valores utilizados, uma bateria de testes foi realizada em busca de um resultado mais próximo possível do original, com o objetivo de tentar comprovar (ao menos visualmente) o comportamento da Jellyfish apresentado no artigo.
-A figura a seguir apresenta o resultado mais aproximado obtido, usando 231 swicthes, com 12 interconexões cada, e 686 hosts.
-<img src="figures/figure9_reproduction.png" width="500" ></img>
+<p align="justify">Como os autores não mencionam exatamente os valores utilizados, uma bateria de testes foi realizada em busca de um resultado mais próximo possível do original, com o objetivo de tentar comprovar (ao menos visualmente) o comportamento da Jellyfish apresentado no artigo.</p>
+<p align="justify">A figura a seguir apresenta o resultado mais aproximado obtido, usando 231 swicthes, com 12 interconexões cada, e 686 hosts.</p>
+<img src="https://github.com/joseflauzino/JellyFish_vs_FatTree/tree/master/figures/figure9_reproduction.png" width="500" ></img>
+
 Reprodução da Figura 9
 
-Essa reprodução reafirma que o ECMP não gera uma diversidade suficiente para a Jellyfish, sendo uma melhor opção o k-shortest-path.
-Foi observado que variando esses fatores as linhas gráfico se altera, porém o comportamento se mantém similar.
+<p align="justify">Essa reprodução reafirma que o ECMP não gera uma diversidade suficiente para a Jellyfish, sendo uma melhor opção o k-shortest-path.</p>
+<p align="justify">Foi observado que variando esses fatores as linhas gráfico se altera, porém o comportamento se mantém similar.</p>
 
 OK (tentar melhorar)- Qual o resultado que você conseguiu? Correspondeu ao papel original?
 - Você estendeu o experimento de alguma forma?
