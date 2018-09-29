@@ -52,7 +52,7 @@ Os resultados apresentados na Figura 9  dependem de três fatores:
 
 <p align="justify">A figura a seguir apresenta o resultado mais aproximado obtido, usando 231 swicthes, com 12 interconexões cada, e 686 hosts.</p>
 
-![](https://statig1.akamaized.net/bancodeimagens/8y/fy/5m/8yfy5m6q3hoq0jror74husliw.jpg)
+![](https://github.com/joseflauzino/JellyFish_vs_FatTree/tree/master/figures/figure9_reproduction.png)
 
 Reprodução da Figura 9
 
