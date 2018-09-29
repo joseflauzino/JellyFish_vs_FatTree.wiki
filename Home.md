@@ -46,12 +46,18 @@ Os resultados apresentados na Figura 9  dependem de três fatores:
 
 <p align="justify">A figura a seguir apresenta o resultado mais aproximado obtido, usando 231 swicthes, com 12 interconexões cada, e 686 hosts.</p>
 
-Figura9
 ![Reprodução da Figura 9](https://github.com/joseflauzino/JellyFish_vs_FatTree/blob/master/figures/figure9_reproduction.png)
 
-<p align="justify">Essa reprodução reafirma que o ECMP não gera uma diversidade suficiente para a Jellyfish, sendo uma melhor opção o k-shortest-path.</p>
+<p align="justify">Essa figura apenas representa em um formato de mais simples visualização os dados obtidos através da contagem feita pelos protocolos. Veja abaixo um pequeno trecho dos dados gerados.</p>
 
-<p align="justify">Foi observado que variando esses fatores as linhas gráfico se altera, porém o comportamento se mantém similar.</p>
+	{('0', '2'): [['0', u'1', u'3', '2'], ['0', u'8', u'9', '2']], ... '9']], ('0', '6'): [['0', '6']], ('1', '8'): [['1', u'0', '8']], ('2', '6'): [['2', u'3', u'1', '6'], ['2', u'4', u'5', '6']], ('6', '8'): [['6', u'0', '8']], ('1', '3'): [['1', '3']], ('4', '9'): [['4', '9']]}
+
+
+<p align="justify">Analisando em detalhe esses dados foi possível observar que 1.525 links são utilizados por no máximo dois caminhos distintos com o ECMP de 8 vias. Isso significa que mais da metade dos links existentes estão sendo utilizados por apenas dois caminhos, ou seja, há um grande desperdício da capacidade da rede.</p>
+
+<p align="justify">Já o k-shortest-paths (com k=8) mostrou um comportamento muito melhor, tendo em vista que o número de links utilizados por não mais que dois caminhos cai para 387.</p> 
+
+<p align="justify">Essa reprodução reafirma que o ECMP não gera uma diversidade suficiente para a Jellyfish, sendo uma melhor opção o k-shortest-path, condizendo com o que foi defendido pelos autores.</p>
 
 ## Tabela 1
 Congestion Control | Fat-Tree ECMP | Jellyfish ECMP | Jellyfish 8-shortest paths |
