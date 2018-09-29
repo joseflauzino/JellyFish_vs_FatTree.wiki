@@ -52,8 +52,6 @@ Os resultados apresentados na Figura 9  dependem de três fatores:
 
 <p align="justify">A figura a seguir apresenta o resultado mais aproximado obtido, usando 231 swicthes, com 12 interconexões cada, e 686 hosts.</p>
 
-![](https://github.com/joseflauzino/JellyFish_vs_FatTree/tree/master/figures/figure9_reproduction.png)
-
 Reprodução da Figura 9
 
 <p align="justify">Essa reprodução reafirma que o ECMP não gera uma diversidade suficiente para a Jellyfish, sendo uma melhor opção o k-shortest-path.</p>
