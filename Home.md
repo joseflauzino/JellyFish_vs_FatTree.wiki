@@ -51,7 +51,8 @@ Os resultados apresentados na Figura 9  dependem de três fatores:
 <p align="justify">Como os autores não mencionam exatamente os valores utilizados, uma bateria de testes foi realizada em busca de um resultado mais próximo possível do original, com o objetivo de tentar comprovar (ao menos visualmente) o comportamento da Jellyfish apresentado no artigo.</p>
 
 <p align="justify">A figura a seguir apresenta o resultado mais aproximado obtido, usando 231 swicthes, com 12 interconexões cada, e 686 hosts.</p>
-![](https://statig1.akamaized.net/bancodeimagens/8y/fy/5m/8yfy5m6q3hoq0jror74husliw.jpg)
+
+Reprodução da Figura 9
 
 <p align="justify">Essa reprodução reafirma que o ECMP não gera uma diversidade suficiente para a Jellyfish, sendo uma melhor opção o k-shortest-path.</p>
 
