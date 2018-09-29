@@ -9,13 +9,8 @@
 
 <p align="justify">Todavia, ao empregar uma nova topologia, novos desafios podem surgir como o roteamento e o controle de congestionamento. Isso porque, parte da proposta é que a topologia ofereça uma grande diversidade de caminhos para os nós se conectarem. Essa característica torna a Jellyfish uma rede de alta capacidade, pois o objetivo é que os dados fluam de forma balanceada por diferentes caminhos, utilizando a capacidade total da rede (evitando o desperdício de recurso). Sendo assim, é preciso que o protocolo de roteamento seja capaz de identificar a maior quantidade possível de caminhos (usando o maior número de links, sem deixar links inutilizáveis) para que o protocolo de controle de congestinamento tenha uma variedade de caminhos disponíveis para encaminhar o tráfego de forma balanceada.</p>
 
-Ok (tentar melhorar) - Que problema a Jellyfish estava tentando resolver?
-Ok (tentar melhorar) - Qual era o estado da arte no momento em que o artigo foi publicado?
-
 ## Experimentos do artigo
 <p align="justify">No intuito de apresentar algumas propriedades da Jellyfish, bem como comprovar alguns avanços providos pela mesma, são realizados diversos experimentos, muitos deles comparando a Jellyfish com a topologia Fat-Tree.</p>
-
-(falar mais sobre os experimentos)
 
 <p align="justify">Dois experimentos foram reproduzidos neste repositório, sendo eles a Figura 9 e a Tabela 1. Ambos estão relacionados à capacidade da topologia.</p>
 
@@ -38,16 +33,14 @@ Ok (tentar melhorar) - Qual era o estado da arte no momento em que o artigo foi 
 
 <p align="justify">Um último, que pode ser considerado adicional (já que não faz parte do experimento da Figura 9) passo foi criar as tabelas de roteamento tanto do ECMP quanto do k-shortest-path. Essas tabelas seram utilizadas no próximo experimento.</p>
 
-- Destaque as vantagens da sua abordagem
-
 > Veja no <a href="https://github.com/joseflauzino/JellyFish_vs_FatTree">README</a> como executar o experimento.
 
 ### Resultados obtidos
 Os resultados apresentados na Figura 9  dependem de três fatores:
 
-	- Número de switches
-	- Número de conexões entre switches
-	- Quantidade de hosts
+- Número de switches
+- Número de conexões entre switches
+- Quantidade de hosts
 
 <p align="justify">Como os autores não mencionam exatamente os valores utilizados, uma bateria de testes foi realizada em busca de um resultado mais próximo possível do original, com o objetivo de tentar comprovar (ao menos visualmente) o comportamento da Jellyfish apresentado no artigo.</p>
 
@@ -58,9 +51,6 @@ Os resultados apresentados na Figura 9  dependem de três fatores:
 <p align="justify">Essa reprodução reafirma que o ECMP não gera uma diversidade suficiente para a Jellyfish, sendo uma melhor opção o k-shortest-path.</p>
 
 <p align="justify">Foi observado que variando esses fatores as linhas gráfico se altera, porém o comportamento se mantém similar.</p>
-
-OK (tentar melhorar)- Qual o resultado que você conseguiu? Correspondeu ao papel original?
-- Você estendeu o experimento de alguma forma?
 
 ## Tabela 1
 Congestion Control | Fat-Tree ECMP | Jellyfish ECMP | Jellyfish 8-shortest paths |
