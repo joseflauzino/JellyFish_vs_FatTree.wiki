@@ -1,4 +1,3 @@
-![](https://github.com/joseflauzino/JellyFish_vs_FatTree/blob/master/figures/figure9_reproduction.png)
 # O Artigo
 <p align="justify">	Em ambientes que necessitam continuamente efetuar transferências de grandes volumes de dados em altas taxas de transferência, como ocorre em data centers, é fundamental o uso de redes de alta capacidade que suportem a carga de trabalho exigida. Ao projetar redes desse tipo, diversos desafios são enfrentados. O artigo intitulado "Jellyfish: Networking Data Centers Randomly"[1], publicado no USENIX NSDI'12, trata a respeito de um problema crucial, a expanssão incremental da rede. Em redes que possuem essa característica é possível adicionar servidores e capacidade de rede (novas midleboxes, links, etc.) de forma incremental a medida que as demandas surgem, por exemplo, novos usuários ou aplicações.</p>
 
@@ -52,6 +51,8 @@ Os resultados apresentados na Figura 9  dependem de três fatores:
 <p align="justify">Como os autores não mencionam exatamente os valores utilizados, uma bateria de testes foi realizada em busca de um resultado mais próximo possível do original, com o objetivo de tentar comprovar (ao menos visualmente) o comportamento da Jellyfish apresentado no artigo.</p>
 
 <p align="justify">A figura a seguir apresenta o resultado mais aproximado obtido, usando 231 swicthes, com 12 interconexões cada, e 686 hosts.</p>
+
+![](https://github.com/joseflauzino/JellyFish_vs_FatTree/blob/master/figures/figure9_reproduction.png)
 
 Reprodução da Figura 9
 
