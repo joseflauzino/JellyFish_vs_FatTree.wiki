@@ -19,7 +19,7 @@
 <p align="justify">Já a Tabela 1 faz um comparativo do funcionamento de protocolos de controle de congestionamento sendo implementados tanto em uma topologia Jellyfish quanto em uma Fat-Tree. Os protocolos comparados foram o TCP com 1 e 8 fluxos e o MPTCP com 8 subfluxos.</p>
 
 # 2 - Reproduzindo experimentos
-<p align="justify">Por motivos de simplicidade e compatibilidade com o Mininet, python foi a linguagem de programação escolhida para implementação.</p>
+<p align="justify">O Mininet foi escolhido como o simulador de redes, já que possui ampla documentação e um funcionamento estável. Por motivos de simplicidade e compatibilidade com o Mininet, python foi a linguagem de programação adotada para implementação.</p>
 
 ## 2.1 - Figura 9
 ### 2.1.1 Detalhes da implementação
@@ -59,6 +59,7 @@ Os resultados apresentados na Figura 9  dependem de três fatores:
 <p align="justify">Essa reprodução reafirma que o ECMP não gera uma diversidade suficiente para a Jellyfish, sendo uma melhor opção o k-shortest-path, condizendo com o que foi defendido pelos autores.</p>
 
 ## 2.2 Tabela 1
+
 Congestion Control | Fat-Tree ECMP | Jellyfish ECMP | Jellyfish 8-shortest paths |
 ------------------ | :-----------: | :------------: | :------------------------: |
 TCP 1 flow         | 48.0%         | 57.9%          | 48.3%                      |
