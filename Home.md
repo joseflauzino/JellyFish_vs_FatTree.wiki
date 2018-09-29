@@ -51,7 +51,7 @@ Os resultados apresentados na Figura 9  dependem de três fatores:
 <p align="justify">Como os autores não mencionam exatamente os valores utilizados, uma bateria de testes foi realizada em busca de um resultado mais próximo possível do original, com o objetivo de tentar comprovar (ao menos visualmente) o comportamento da Jellyfish apresentado no artigo.</p>
 
 <p align="justify">A figura a seguir apresenta o resultado mais aproximado obtido, usando 231 swicthes, com 12 interconexões cada, e 686 hosts.</p>
-![](https://github.com/joseflauzino/JellyFish_vs_FatTree/tree/master/figures/figure9_reproduction.png)
+
 
 Reprodução da Figura 9
 
