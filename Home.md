@@ -19,11 +19,11 @@
 <p align="justify">Já a Tabela 1 faz um comparativo do funcionamento de protocolos de controle de congestionamento sendo implementados tanto em uma topologia Jellyfish quanto em uma Fat-Tree. Os protocolos comparados foram o TCP com 1 e 8 fluxos e o MPTCP com 8 subfluxos.</p>
 
 # 2 - Reproduzindo experimentos
-## 2.1 - Figura 9
-### 2.1.1 Detalhes da implementação
 <p align="justify">Por motivos de simplicidade e compatibilidade com o Mininet, python foi a linguagem de programação escolhida para implementação.</p>
 
-<p align="justify">Já que a Jellyfish pode ser representada como um grafo regular aleatório, foi usada uma biblioteca python denominada networkx, pois a mesma possibilita elaborar uma diversidade de grafos de forma trivial, além de prover muitas funções, como por exemplo, busca de menor caminho.</p>
+## 2.1 - Figura 9
+### 2.1.1 Detalhes da implementação
+<p align="justify">Partindo do princípio de que a Jellyfish pode ser representada como um grafo regular aleatório, foi usada uma biblioteca python denominada networkx, pois a mesma possibilita elaborar uma diversidade de grafos de forma trivial, além de prover muitas funções, como por exemplo, busca de menor caminho.</p>
 
 <p align="justify">A abordagem para executar o experimento foi construir a Jellyfish como um grafo regular aleatório a partir de parâmetros passados por linha de comando a respeito das características da rede, como número de switches, conexões entre os switches e de quantidade de hosts.</p>
 
