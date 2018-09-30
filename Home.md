@@ -21,6 +21,8 @@
 # 2 - Reproduzindo experimentos
 <p align="justify">O Mininet foi escolhido como o simulador de redes, já que possui ampla documentação e um funcionamento estável. Por motivos de simplicidade e compatibilidade com o Mininet, python foi a linguagem de programação adotada para implementação.</p>
 
+<p align="justify">OParte do código foi desenvolvido com base nos repositórios <a href="https://github.com/lechengfan/cs244-assignment2">cs244-assignment2</a> e <a href="https://github.com/pranav93y/mininet-topology-simulation">mininet-topology-simulation</a>.</p>
+
 ## 2.1 - Figura 9
 ### 2.1.1 Detalhes da implementação
 <p align="justify">Partindo do princípio de que a Jellyfish pode ser representada como um grafo regular aleatório, foi usada uma biblioteca python denominada networkx, pois a mesma possibilita elaborar uma diversidade de grafos de forma trivial, além de prover muitas funções, como por exemplo, busca de menor caminho.</p>
@@ -76,7 +78,7 @@ Os resultados apresentados na Figura 9  dependem de três fatores:
 
 <p align="justify">Posteriormente é usado um código python similar ao da Jellifish para criar o script de testes com o iperf.</p>
 
-<p align="justify">Por fim, o Mininet é iniciado, o script é executado e os dados de saída arqmazenados. </p>
+<p align="justify">Por fim, o Mininet é iniciado, o script é executado e os dados de saída armazenados.</p>
 
 ### 2.2.2 Resultados obtidos
 <p align="justify">A seguir é apresentada a reprodução da Tabela 1 a partir dos experimentos.</p>
@@ -100,8 +102,14 @@ MPTCP 8 subflows   | --            | --             |  --                       
 > Veja no <a href="https://github.com/joseflauzino/JellyFish_vs_FatTree">README</a> como executar o experimento.
 
 # 3 - Desafios encontrados
+<p align="justify">Por conta de pouca experiência em redes SDN e com o Mininet, boa parte dos esforços foram concentrados em estudo de métodos de implementação de redes para o Mininet e testes de controlodores que fossem compatíveis com as topologias testadas.</p> 
+
+<p align="justify">Um desafio não vencido foi o uso MPTCP, já que o mesmo não faz parte, por exemplo, do kernel do sistema Linux. Algumas tentativas foram realizadas, mas todas sem sucesso.</p>
 
 # Conclusão
+<p align="justify">Este reposítório apresenta uma abordagem para reproduzir alguns dos esperimentos feitos pelos criadores da Jellyfish, bem como os resultados obtidos.</p>
+
+<p align="justify">Pode-se concluir que a Jellyfish possui muitas vantagens em relação a Fat-Tree quando implementada com protocolos de roteamento e controle de congestionamento adequado.</p>
 
 # Referências
 [1] Ankit Singla, Chi-Yao Hong, Lucian Popa, and P. Brighten Godfrey. 2011. Jellyfish: networking data centers, randomly. In Proceedings of the 3rd USENIX conference on Hot topics in cloud computing (HotCloud'11). USENIX Association, Berkeley, CA, USA, 12-12.
