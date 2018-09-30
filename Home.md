@@ -16,7 +16,7 @@
 
 <p align="justify">A Figura 9  apresenta o comportamento de alguns protocolos de roteamento rodando em uma topologia Jellyfish. Os protocolos utilizados são o k-shortest-path com k=8 e o ECMP de 8 vias e até mesmo de 64. Com os resultados apresentados por essa figura é possível observar que o ECMP (com 8 ou 64 vias) não fornece uma diversidade interessante de caminhos em uma Jellyfish para que a maior capacidade possível da rede seja utilizada. De forma oposta, o k-shortest-path se mostrou ideal para a Jellyfish, já que aproveita melhor os links disponíveis.</p>
 
-<p align="justify">Já a Tabela 1 faz um comparativo do funcionamento de protocolos de controle de congestionamento sendo implementados tanto em uma topologia Jellyfish quanto em uma Fat-Tree. Os protocolos comparados foram o TCP com 1 e 8 fluxos e o MPTCP com 8 subfluxos.</p>
+<p align="justify">Já a Tabela 1 faz um comparativo do funcionamento de protocolos de controle de congestionamento sendo implementados tanto em uma topologia Jellyfish quanto em uma Fat-Tree. Os protocolos comparados foram o TCP com 1 e 8 fluxos e o MPTCP com 8 subfluxos. Para ambos foram utilizadas tabelas de roteamento geradas pelo ECMP de 8 vias e também pelo k-shortest-path com k=8.</p>
 
 # 2 - Reproduzindo experimentos
 <p align="justify">O Mininet foi escolhido como o simulador de redes, já que possui ampla documentação e um funcionamento estável. Por motivos de simplicidade e compatibilidade com o Mininet, python foi a linguagem de programação adotada para implementação.</p>
@@ -60,9 +60,26 @@ Os resultados apresentados na Figura 9  dependem de três fatores:
 
 ## 2.2 Tabela 1
 ### 2.2.1 Detalhes da implementação
+<p align="justify">Para os experimentos dessa tabela foram utilizadas diferentes ferramentas para cada topologia.</p> 
+
+<p align="justify">No experimento anterior (Figura 9) a Jellyfish foi gerada como um grafo, e a partir deste foram obtidos os demais dados necessários. Dentre esse conteúdo estão a lista de adjacência e as tabelas de roteamento do ECMP e k-shortest-paths.</p> 
+
+<p align="justify">Desse modo, a abordagem desse experimento foi executar o pox e riplpox são passando como parâmetro na linha de comando a lista de adjacência e tabela de roteamento bem como as demais características da rede (topologia, número de switches, etc.).</p>
+
+<p align="justify">O próximo passo foi gerar o script de comandos iperf para testar a rede.</p>
+
+<p align="justify">Depois o Mininet é executado recebendo as características da rede juntamente com a lista de adjacência.</p>
+
+<p align="justify">Com a rede iniciada basta apenas executar o script na CLI do Mininet e aguardar os resultados serem gravados em arquivos localizados em um diretóriio apropriado.</p>
+
+<p align="justify">Para criar a rede Fat-Tree primeiro é iniciado um controlador pox informando as características da rede e que o roteamento deve ser encarregado pelo ECMP (já que a Tabela 1 só apresenta resultados da Fat-tree com ese protocolo).</p>
+
+<p align="justify">Posteriormente é usado um código python similar ao da Jellifish para criar o script de testes com o iperf.</p>
+
+<p align="justify">Por fim, o Mininet é iniciado, o script é executado e os dados de saída arqmazenados. </p>
 
 ### 2.2.2 Resultados obtidos
-
+<p align="justify">A seguir é apresentada a reprodução da Tabela 1 a partir dos experimentos.</p>
 
 Congestion Control | Fat-Tree ECMP | Jellyfish ECMP | Jellyfish 8-shortest paths |
 ------------------ | :-----------: | :------------: | :------------------------: |
@@ -70,6 +87,15 @@ TCP 1 flow         | 83.43%        | 79.79%         | 62.21%                    
 TCP 8 flows        | 69.20%        | 84.95%         | 90.14%                     |
 MPTCP 8 subflows   | --            | --             |  --                        |
 
+<p align="justify">Uma primeira observação é que a reprodução foi feita de forma parcial por conta de dificuldades encontradas ao executar o MPTCP (discutidas na sessão 3).</p>
+
+<p align="justify">Outra divergência é que por conta de limitação de processamento computacional, os testes foram realizados com redes menores: 20 switches e 16 hosts.</p>
+
+<p align="justify">De modo geral, os resultados mostram a superioridade da Jellyfish em relação à Fat-Tree. No entanto, alguns deles se diferem dos apresentados no artigo.</p>
+
+<p align="justify">Um deles é da Fat-Tree com ECMP e 8 fluxos TCP, onde de 92.2% da tabela em [1] caiu para 69.20%. Curiosamente, ficando até mais baixo que o resultada da mesma topologia com TCP de 8 fluxos. A suspeita do ocorrido é que pelo fato do ambiente testado ser relativamente pequeno (poucos switches e hosts) os 8 fluxos do TCP não puderam ser bem aproveitados, pois não existiam caminhos (links) suficientes.</p>
+
+<p align="justify">Apesar de algumas divergências, um dos principais resultados pode ser comprovado. A Jellyfish com o k-shortest-paths (k=8) e 8 fluxos TCP mostrou um comportamento muito semelhante à tabela original, já que em [1] o resultado foi 92.3% e na reprodução foi 90.14%.</p>
 
 > Veja no <a href="https://github.com/joseflauzino/JellyFish_vs_FatTree">README</a> como executar o experimento.
 
