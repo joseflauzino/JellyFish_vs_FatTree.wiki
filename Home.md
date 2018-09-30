@@ -62,8 +62,8 @@ Os resultados apresentados na Figura 9  dependem de três fatores:
 
 Congestion Control | Fat-Tree ECMP | Jellyfish ECMP | Jellyfish 8-shortest paths |
 ------------------ | :-----------: | :------------: | :------------------------: |
-TCP 1 flow         | 00.0%         | 79.79%         | 62.21%                     |
-TCP 8 flows        | 00.0%         | 84.95%         | 90.14%                     |
+TCP 1 flow         | 83.43%         | 79.79%         | 62.21%                     |
+TCP 8 flows        | 69.20%         | 84.95%         | 90.14%                     |
 MPTCP 8 subflows   | --            | --             |  --                        |
 
 Reprodução da Tabela 1
