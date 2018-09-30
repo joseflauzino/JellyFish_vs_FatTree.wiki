@@ -21,7 +21,7 @@
 # 2 - Reproduzindo experimentos
 <p align="justify">O Mininet foi escolhido como o simulador de redes, já que possui ampla documentação e um funcionamento estável. Por motivos de simplicidade e compatibilidade com o Mininet, python foi a linguagem de programação adotada para implementação.</p>
 
-<p align="justify">OParte do código foi desenvolvido com base nos repositórios <a href="https://github.com/lechengfan/cs244-assignment2">cs244-assignment2</a> e <a href="https://github.com/pranav93y/mininet-topology-simulation">mininet-topology-simulation</a>.</p>
+<p align="justify">Parte do código foi desenvolvido com base nos repositórios <a href="https://github.com/lechengfan/cs244-assignment2">cs244-assignment2</a> e <a href="https://github.com/pranav93y/mininet-topology-simulation">mininet-topology-simulation</a>.</p>
 
 ## 2.1 - Figura 9
 ### 2.1.1 Detalhes da implementação
