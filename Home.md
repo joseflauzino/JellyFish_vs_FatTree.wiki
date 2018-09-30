@@ -59,18 +59,23 @@ Os resultados apresentados na Figura 9  dependem de três fatores:
 <p align="justify">Essa reprodução reafirma que o ECMP não gera uma diversidade suficiente para a Jellyfish, sendo uma melhor opção o k-shortest-path, condizendo com o que foi defendido pelos autores.</p>
 
 ## 2.2 Tabela 1
+### 2.2.1 Detalhes da implementação
+
+### 2.2.2 Resultados obtidos
+
 
 Congestion Control | Fat-Tree ECMP | Jellyfish ECMP | Jellyfish 8-shortest paths |
 ------------------ | :-----------: | :------------: | :------------------------: |
-TCP 1 flow         | 83.43%         | 79.79%         | 62.21%                     |
-TCP 8 flows        | 69.20%         | 84.95%         | 90.14%                     |
+TCP 1 flow         | 83.43%        | 79.79%         | 62.21%                     |
+TCP 8 flows        | 69.20%        | 84.95%         | 90.14%                     |
 MPTCP 8 subflows   | --            | --             |  --                        |
 
-Reprodução da Tabela 1
 
 > Veja no <a href="https://github.com/joseflauzino/JellyFish_vs_FatTree">README</a> como executar o experimento.
 
-## Desafios encontrados
+# 3 - Desafios encontrados
+
+# Conclusão
 
 # Referências
 [1] Ankit Singla, Chi-Yao Hong, Lucian Popa, and P. Brighten Godfrey. 2011. Jellyfish: networking data centers, randomly. In Proceedings of the 3rd USENIX conference on Hot topics in cloud computing (HotCloud'11). USENIX Association, Berkeley, CA, USA, 12-12.
